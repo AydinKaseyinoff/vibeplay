@@ -1,0 +1,80 @@
+/* Мини-плеер */
+.audio-player {
+  position: fixed;
+  bottom: 60px;
+  left: 0;
+  right: 0;
+  background: #282828;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.7);
+  color: #eee;
+  font-weight: 600;
+  z-index: 100;
+}
+
+.audio-player button {
+  background: #ff6f61;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.audio-player button:hover {
+  background: #e65b50;
+}
+
+/* Развёрнутый плеер */
+.audio-player-expanded {
+  position: fixed;
+  inset: 0;
+  background-color: #1e1e1e;
+  color: #fff;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  z-index: 200;
+}
+
+.expanded-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.track-title-expanded {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff6f61;
+}
+
+.player-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin-top: auto;
+  padding-bottom: 40px;
+}
+
+.player-controls button {
+  background: #ff6f61;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  padding: 12px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.player-controls button:hover {
+  background: #e65b50;
+}
